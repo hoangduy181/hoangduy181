@@ -1,8 +1,8 @@
 {
   "login": "hoangduy181",
   "level": 9,
-  "overall": "B",
-  "overallPercentile": 0.8665846151517081,
+  "overall": "A",
+  "overallPercentile": 0.8702395782145115,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -43,12 +43,19 @@
     },
     {
       "code": "CHA",
-      "value": 5,
+      "value": 6,
       "rank": "B",
-      "percentile": 0.812807557345121
+      "percentile": 0.8348183849229494
     }
   ],
   "events": [
+    {
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "B",
+      "to": "A",
+      "at": "2026-12-02T14:25:08.675Z"
+    },
     {
       "kind": "stat",
       "subject": "VIT",
@@ -138,7 +145,7 @@
     {
       "id": "beacon",
       "tier": 0,
-      "value": 5
+      "value": 6
     },
     {
       "id": "guild-hopper",
@@ -193,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-30",
         "cleared": 0,
@@ -476,5 +488,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-01T07:42:33.780Z"
+  "syncedAt": "2026-12-02T14:25:08.675Z"
 }
