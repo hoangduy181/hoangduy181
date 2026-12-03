@@ -62,13 +62,6 @@
       "from": "D",
       "to": "C",
       "at": "2026-11-28T00:31:04.282Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "escape-artist",
-      "from": "0",
-      "to": "1",
-      "at": "2026-11-26T00:58:38.093Z"
     }
   ],
   "achievements": [
@@ -200,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 0,
@@ -488,5 +486,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-02T14:25:08.675Z"
+  "syncedAt": "2026-12-03T18:47:43.682Z"
 }
