@@ -48,15 +48,7 @@
       "percentile": 0.8348183849229494
     }
   ],
-  "events": [
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "B",
-      "to": "A",
-      "at": "2026-12-02T14:25:08.675Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-09",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-08",
         "cleared": 0,
@@ -480,11 +477,6 @@
         "date": "2026-10-10",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-09",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 0,
@@ -499,5 +491,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-09T02:32:33.280Z"
+  "syncedAt": "2026-12-10T06:48:44.203Z"
 }
