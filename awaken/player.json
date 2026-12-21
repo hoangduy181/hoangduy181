@@ -2,7 +2,7 @@
   "login": "hoangduy181",
   "level": 9,
   "overall": "A",
-  "overallPercentile": 0.8702395782145115,
+  "overallPercentile": 0.870565991797069,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 99,
+      "value": 100,
       "rank": "C",
-      "percentile": 0.6750385402521194
+      "percentile": 0.6773283299796181
     },
     {
       "code": "AGI",
@@ -48,7 +48,15 @@
       "percentile": 0.8348183849229494
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "relentless",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-21T23:32:37.124Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -67,8 +75,8 @@
     },
     {
       "id": "relentless",
-      "tier": 0,
-      "value": 99
+      "tier": 1,
+      "value": 100
     },
     {
       "id": "unbroken",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 0,
@@ -472,11 +485,6 @@
         "date": "2026-10-22",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-21",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 0,
@@ -491,5 +499,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-20T20:33:58.058Z"
+  "syncedAt": "2026-12-21T23:32:37.124Z"
 }
