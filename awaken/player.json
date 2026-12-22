@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 20
+      "value": 21
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 8
+      "value": 9
     },
     {
       "id": "boss-slayer",
@@ -176,7 +176,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 3
+      "value": 4
     },
     {
       "id": "collector",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 0,
@@ -480,24 +485,19 @@
         "date": "2026-10-23",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-22",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 8,
+    "questsDone": 9,
     "bosses": [],
-    "escapes": 3,
+    "escapes": 4,
     "kinds": [
       "contribute",
       "average",
       "three"
     ]
   },
-  "syncedAt": "2026-12-21T23:32:37.124Z"
+  "syncedAt": "2026-12-22T21:55:09.520Z"
 }
